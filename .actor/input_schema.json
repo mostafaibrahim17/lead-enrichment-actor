@@ -1,0 +1,24 @@
+{
+  "title": "Lead Enrichment Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "domains": {
+      "title": "Domains",
+      "type": "array",
+      "description": "List of company domains to enrich (e.g. stripe.com, linear.app)",
+      "editor": "stringList",
+      "items": {
+        "type": "string"
+      }
+    },
+    "timeoutPerSourceSecs": {
+      "title": "Timeout per source (seconds)",
+      "type": "integer",
+      "description": "Maximum time each source can take before being timed out",
+      "default": 120,
+      "prefill": 120
+    }
+  },
+  "required": ["domains"]
+}

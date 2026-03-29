@@ -1,0 +1,9 @@
+{
+  "actorSpecification": 1,
+  "name": "lead-enrichment-actor",
+  "title": "Lead Enrichment Pipeline",
+  "description": "Enriches company leads from 5 sources in parallel with confidence scoring",
+  "version": "1.0.0",
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile"
+}
