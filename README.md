@@ -142,10 +142,6 @@ lead-enrichment-actor/
 - About 6% of blogs return empty HTML from JS rendering. CheerioCrawler cannot parse these. PlaywrightCrawler handles them at ~100x the compute cost.
 - Session pools rotate identity but do not throttle frequency. Add delays between domains to avoid rate limits.
 
-## Tutorial
-
-Full walkthrough: [How I built a lead enrichment pipeline with Crawlee that costs half a cent per lead](https://blog.apify.com/lead-enrichment-pipeline-crawlee/)
-
 ## License
 
 MIT
